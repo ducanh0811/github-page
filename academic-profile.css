@@ -262,6 +262,12 @@ a:focus-visible {
   text-align: center;
 }
 
+.site-footer__views img {
+  display: block;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
 @media (max-width: 640px) {
   html {
     scroll-padding-top: 124px;
